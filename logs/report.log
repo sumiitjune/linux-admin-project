@@ -38,3 +38,43 @@ dnsmasq      846  1.6  6.9 2802716 466216 ?      Ssl  02:05   3:10 mysqld
 root         848  0.6  4.7 7136900 320360 ?      Ssl  02:05   1:18 java -jar notes-app.jar
 root         508  0.0  1.2 2648348 82336 ?       Ssl  02:05   0:09 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
 root         453  0.2  0.7 2236868 48444 ?       Ssl  02:05   0:33 /usr/bin/containerd
+===== SYSTEM REPORT =====
+Wed Apr 22 05:25:01 IST 2026
+
+CPU LOAD: 
+ 05:25:01 up  3:19,  4 users,  load average: 0.19, 0.08, 0.02
+
+DISK USAGE: 
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.3G     0  3.3G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.3G  4.0K  3.3G   1% /mnt/wsl
+drivers         476G  183G  294G  39% /usr/lib/wsl/drivers
+/dev/sdd       1007G   36G  920G   4% /
+none            3.3G  112K  3.3G   1% /mnt/wslg
+none            3.3G     0  3.3G   0% /usr/lib/wsl/lib
+rootfs          3.3G  2.7M  3.3G   1% /init
+none            3.3G  1.2M  3.3G   1% /run
+none            3.3G     0  3.3G   0% /run/lock
+none            3.3G     0  3.3G   0% /run/shm
+none            3.3G  100K  3.3G   1% /mnt/wslg/versions.txt
+none            3.3G  100K  3.3G   1% /mnt/wslg/doc
+C:\             476G  183G  294G  39% /mnt/c
+snapfuse         74M   74M     0 100% /snap/core22/2411
+snapfuse        9.0M  9.0M     0 100% /snap/ngrok/370
+snapfuse        9.2M  9.2M     0 100% /snap/ngrok/375
+snapfuse         49M   49M     0 100% /snap/snapd/26382
+tmpfs           659M   48K  658M   1% /run/user/1000
+tmpfs           659M   48K  658M   1% /run/user/0
+tmpfs           659M   48K  658M   1% /run/user/1001
+
+FREE MEMORY
+               total        used        free      shared  buff/cache   available
+Mem:            6580        1450        4723           4         564        5129
+Swap:           2048           0        2048
+
+TOP PROCESSES:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+dnsmasq      846  1.6  6.9 2802716 466216 ?      Ssl  02:05   3:12 mysqld
+root         848  0.6  4.7 7136900 320360 ?      Ssl  02:05   1:19 java -jar notes-app.jar
+root         508  0.0  1.2 2648348 82336 ?       Ssl  02:05   0:09 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         453  0.2  0.7 2236868 48444 ?       Ssl  02:05   0:33 /usr/bin/containerd
